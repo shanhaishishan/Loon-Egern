@@ -44,3 +44,9 @@ DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-KEYWORD,siri
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,openai.com
+DOMAIN,issuer.apple.com
+DOMAIN,ropes.apple.com
+DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com
+DOMAIN-SUFFIX,app.apple.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN,openai-api.arkoselabs.com
