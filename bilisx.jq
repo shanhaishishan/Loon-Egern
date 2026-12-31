@@ -49,7 +49,7 @@
         id: 179,
         name: "动态",
         tab_id: "dynamic",
-        uri: "bilibili://following/home/",
+        uri: "bilibili://following/home/?tab=video",
         icon: "http://i0.hdslb.com/bfs/archive/86dfbe5fa32f11a8588b9ae0fccb77d3c27cedf6.png",
         icon_selected: "http://i0.hdslb.com/bfs/archive/25b658e1f6b6da57eecba328556101dbdcb4b53f.png"
     },
